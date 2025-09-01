@@ -69,22 +69,6 @@ cover/
 *.mo
 *.pot
 
-# Django stuff
-*.log
-local_settings.py
-db.sqlite3
-db.sqlite3-journal
-
-# Flask stuff
-instance/
-.webassets-cache
-
-# Scrapy stuff
-.scrapy
-
-# Sphinx documentation
-docs/_build/
-
 # PyBuilder
 .pybuilder/
 target/
@@ -114,9 +98,6 @@ __pypackages__/
 # Celery stuff
 celerybeat-schedule
 celerybeat.pid
-
-# SageMath parsed files
-*.sage.py
 
 # Virtual environments
 .env
@@ -164,30 +145,6 @@ out/
 .vscode/
 *.code-workspace
 
-# Sublime Text
-*.sublime-project
-*.sublime-workspace
-
-# Atom
-.atom/
-
-# Vim
-*.swp
-*.swo
-*~
-.netrwhist
-
-# Emacs
-*~
-\#*\#
-/.emacs.desktop
-/.emacs.desktop.lock
-*.elc
-auto-save-list
-tramp
-.\#*
-
-
 # Code quality tools
 
 # SonarLint
@@ -218,3 +175,7 @@ htmlcov/
 *~
 .#*
 \#*#
+
+#AI Agents
+*/*GEMINI*.md
+*/*CLAUDE*.md
